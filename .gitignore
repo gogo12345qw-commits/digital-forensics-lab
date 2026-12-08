@@ -1,0 +1,10 @@
+*.ova
+*.vmdk
+*.dd
+*.raw
+*.E01
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
